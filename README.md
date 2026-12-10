@@ -1,0 +1,55 @@
+<div align="center">
+
+# Gabriel Alejandro Basilio Almaraz
+
+**Ingeniería en Economía Agrícola (UACh – DICEA) · Econometría Aplicada · Ciencia de Datos & IA**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-gabriel--basilio--almaraz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-basilio-almaraz/)
+[![Email](https://img.shields.io/badge/Email-al21101693%40chapingo.mx-2E7D32?style=for-the-badge&logo=gmail&logoColor=white)](mailto:al21101693@chapingo.mx)
+[![Location](https://img.shields.io/badge/Texcoco%2C%20M%C3%A9xico-UACh-1B365D?style=for-the-badge)](#)
+
+</div>
+
+---
+
+### Perfil Profesional
+
+Estudiante de **Ingeniería en Economía Agrícola** en la **Universidad Autónoma Chapingo (UACh – DICEA)** enfocado en **econometría aplicada, análisis cuantitativo de mercados, finanzas corporativas agrícolas y ciencia de datos**.
+
+Combino teoría económica y modelación estadística rigurosa con programación en **Python, SQL y R** e **Inteligencia Artificial** para transformar microdatos complejos (como **ENIGH**) en análisis financieros, proyecciones de mercado y decisiones estratégicas para el sector agroalimentario.
+
+---
+
+### Stack Técnico
+
+| Área | Herramientas y Tecnologías |
+| :--- | :--- |
+| **Ciencia de Datos y Econometría** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) `statsmodels` `EViews` |
+| **Bases de Datos y Finanzas** | ![SQL](https://img.shields.io/badge/SQLite%2FSQL-003B57?style=flat-square&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Excel](https://img.shields.io/badge/Excel_Financiero-217346?style=flat-square&logo=microsoft-excel&logoColor=white) |
+| **Nube, IA y Desarrollo** | ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) `Microsoft Foundry` `Gemini` `Cursor AI` `Salesforce Agentforce` |
+
+---
+
+### Áreas de Enfoque y Proyectos
+
+- **Econometría y Microdatos (ENIGH):** Depuración masiva de microdatos del INEGI en Python y calibración de modelos probabilísticos (**Logit / Probit**) para análisis de pobreza multidimensional e impacto de subsidios rurales.
+- **Cadenas de Valor y Finanzas Agropecuarias:** Simulación de márgenes de comercialización, costos de transacción, volatilidad internacional de insumos y evaluación financiera de proyectos ganaderos bajo riesgo climático.
+- **Analítica e IA Aplicada:** Dashboards interactivos, automatización con Python y agentes de IA para análisis económico y financiero.
+
+---
+
+### Formación y Certificaciones Destacadas
+
+- **CRUD Operations in MongoDB** — *MongoDB University* (2026)
+- **IA y Agentforce / Introducción a la Ingeniería en IA** — *Salesforce* (2026)
+- **IA Aplicada en ENIGH con Python (80 h)** — *Universidad Autónoma Chapingo / Estudios Econométricos* (2025)
+- **Excel Financiero (80 h)** — *IDMEX* (2025–2026)
+
+---
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Alejandro0521&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2ECC71&icon_color=58A6FF)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Alejandro0521&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2ECC71)
+
+</div>
