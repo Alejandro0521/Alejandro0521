@@ -40,6 +40,7 @@ Combino teoría económica y modelación estadística rigurosa con programación
 
 ### Formación y Certificaciones Concluidas
 
+- **[Python Data Associate — Certificación Oficial](https://www.datacamp.com/certificate/PDA0014676284991)** — *DataCamp* (`ID: PDA0014676284991`, Dic 2026)
 - **[Analista de datos en Python (36 h, Career Track)](https://www.datacamp.com/completed/statement-of-accomplishment/track/ecd0dd83bcdec6b8f9a565a770b185fafb571440)** — *DataCamp* (`Cert. #1,012,519`, Dic 2026)
 - **Excel Financiero (80 h)** — *IDMEX* (`IDMEX2597655968`, 2025–2026)
 - **IA Aplicada en ENIGH con Python (80 h)** — *Universidad Autónoma Chapingo / Estudios Econométricos* (2025)
