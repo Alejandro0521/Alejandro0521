@@ -41,6 +41,7 @@ Combino teoría económica y modelación estadística rigurosa con programación
 ### Formación y Certificaciones Concluidas
 
 - **[Python Data Associate — Certificación Oficial](https://www.datacamp.com/certificate/PDA0014676284991)** — *DataCamp* (`ID: PDA0014676284991`, Dic 2026)
+- **[Python Developer Associate — Certificación Oficial](https://www.datacamp.com/certificate/PDEVA0014509572620)** — *DataCamp* (`ID: PDEVA0014509572620`, Dic 2026)
 - **[Data Science Math Skills](https://coursera.org/verify/5BORQ5IOO0VQ)** — *Duke University / Coursera* (`ID: 5BORQ5IOO0VQ`, Dic 2026)
 - **[Analista de datos en Python (36 h, Career Track)](https://www.datacamp.com/completed/statement-of-accomplishment/track/ecd0dd83bcdec6b8f9a565a770b185fafb571440)** — *DataCamp* (`Cert. #1,012,519`, Dic 2026)
 - **Excel Financiero (80 h)** — *IDMEX* (`IDMEX2597655968`, 2025–2026)
