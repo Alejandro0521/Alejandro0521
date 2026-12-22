@@ -26,23 +26,30 @@ Combino teoría económica y modelación estadística rigurosa con programación
 | :--- | :--- |
 | **Ciencia de Datos y Econometría** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) `statsmodels` `EViews` |
 | **Bases de Datos y Finanzas** | ![SQL](https://img.shields.io/badge/SQLite%2FSQL-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Excel](https://img.shields.io/badge/Excel_Financiero-217346?style=flat-square&logo=microsoft-excel&logoColor=white) |
-| **IA y Desarrollo** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) `Salesforce Agentforce` `Cursor AI` `Gemini` |
+| **IA, Nube y Desarrollo** | ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) `Salesforce Agentforce` `Cursor AI` `Gemini` |
 
 ---
+
+### Proyectos Destacados
+
+- **[AgroMetrics & Risk Engine MX (`mexico-agri-commodities-sql`)](https://github.com/Alejandro0521/mexico-agri-commodities-sql)** — *SQLite (BCNF) · Python · Finanzas Cuantitativas · 2026*  
+  Base de datos relacional (**14,269 registros**, 13 tablas en BCNF, 3 triggers de riesgo/auditoría, 6 índices de cobertura y 5 vistas analíticas) que integra **6 años de datos diarios reales (2021–2026)** de futuros CME/CBOT e ICE, `USD/MXN`, Petróleo WTI y Gas Natural Henry Hub con paridad de importación (*Precio de Indiferencia*), `VaR` histórico (95%/99%), costos por hectárea en 14 DDRs mexicanos y valuación de coberturas (`Put Options` / `Futuros`).
 
 ### Áreas de Enfoque y Proyectos
 
 - **Econometría y Microdatos (ENIGH):** Depuración masiva de microdatos del INEGI en Python y calibración de modelos probabilísticos (**Logit / Probit**) para análisis de pobreza multidimensional e impacto de subsidios rurales.
 - **Cadenas de Valor y Finanzas Agropecuarias:** Simulación de márgenes de comercialización, costos de transacción, volatilidad internacional de insumos y evaluación financiera de proyectos ganaderos bajo riesgo climático.
-- **Analítica e IA Aplicada:** Dashboards interactivos, automatización con Python y herramientas de IA aplicadas al análisis económico y financiero.
 
 ---
 
 ### Formación y Certificaciones Concluidas
 
+- **[Data Analyst Associate — Certificación Oficial](https://www.datacamp.com/certificate/DAA0013123580241)** — *DataCamp* (`ID: DAA0013123580241`, Dic 2026)
 - **[Python Data Associate — Certificación Oficial](https://www.datacamp.com/certificate/PDA0014676284991)** — *DataCamp* (`ID: PDA0014676284991`, Dic 2026)
 - **[Python Developer Associate — Certificación Oficial](https://www.datacamp.com/certificate/PDEVA0014509572620)** — *DataCamp* (`ID: PDEVA0014509572620`, Dic 2026)
 - **[Data Science Math Skills](https://coursera.org/verify/5BORQ5IOO0VQ)** — *Duke University / Coursera* (`ID: 5BORQ5IOO0VQ`, Dic 2026)
+- **[Google Cloud Fundamentals: Core Infrastructure](https://coursera.org/verify/Z6H10HETIV4T)** — *Google Cloud / Coursera* (`ID: Z6H10HETIV4T`, Dic 2026)
+- **[Excel aplicado a los negocios (Nivel Avanzado)](https://coursera.org/verify/KQ57QY9FVE1X)** — *Universidad Austral / Coursera* (`ID: KQ57QY9FVE1X`, Dic 2026)
 - **[Analista de datos en Python (36 h, Career Track)](https://www.datacamp.com/completed/statement-of-accomplishment/track/ecd0dd83bcdec6b8f9a565a770b185fafb571440)** — *DataCamp* (`Cert. #1,012,519`, Dic 2026)
 - **Excel Financiero (80 h)** — *IDMEX* (`IDMEX2597655968`, 2025–2026)
 - **IA Aplicada en ENIGH con Python (80 h)** — *Universidad Autónoma Chapingo / Estudios Econométricos* (2025)
