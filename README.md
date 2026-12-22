@@ -44,6 +44,7 @@ Combino teoría económica y modelación estadística rigurosa con programación
 
 ### Formación y Certificaciones Concluidas
 
+- **[AI Engineer for Data Scientists Associate — Certificación Oficial](https://www.datacamp.com/certificate/AEDS0011908198581)** — *DataCamp* (`ID: AEDS0011908198581`, Dic 2026)
 - **[Data Analyst Associate — Certificación Oficial](https://www.datacamp.com/certificate/DAA0013123580241)** — *DataCamp* (`ID: DAA0013123580241`, Dic 2026)
 - **[Python Data Associate — Certificación Oficial](https://www.datacamp.com/certificate/PDA0014676284991)** — *DataCamp* (`ID: PDA0014676284991`, Dic 2026)
 - **[Python Developer Associate — Certificación Oficial](https://www.datacamp.com/certificate/PDEVA0014509572620)** — *DataCamp* (`ID: PDEVA0014509572620`, Dic 2026)
