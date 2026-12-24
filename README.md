@@ -51,6 +51,7 @@ Combino teoría económica y modelación estadística rigurosa con programación
 - **[Data Science Math Skills](https://coursera.org/verify/5BORQ5IOO0VQ)** — *Duke University / Coursera* (`ID: 5BORQ5IOO0VQ`, Dic 2026)
 - **[Google Cloud Fundamentals: Core Infrastructure](https://coursera.org/verify/Z6H10HETIV4T)** — *Google Cloud / Coursera* (`ID: Z6H10HETIV4T`, Dic 2026)
 - **[Excel aplicado a los negocios (Nivel Avanzado)](https://coursera.org/verify/KQ57QY9FVE1X)** — *Universidad Austral / Coursera* (`ID: KQ57QY9FVE1X`, Dic 2026)
+- **[Designing Agribusiness for Sustainable Investment](https://iucnacademy.org/certificate-verification/13F3637E1-13F285535-13950F979/)** — *IUCN Academy* (`ID: 13F3637E1-13F285535-13950F979`, Dic 2026)
 - **[Analista de datos en Python (36 h, Career Track)](https://www.datacamp.com/completed/statement-of-accomplishment/track/ecd0dd83bcdec6b8f9a565a770b185fafb571440)** — *DataCamp* (`Cert. #1,012,519`, Dic 2026)
 - **Excel Financiero (80 h)** — *IDMEX* (`IDMEX2597655968`, 2025–2026)
 - **IA Aplicada en ENIGH con Python (80 h)** — *Universidad Autónoma Chapingo / Estudios Econométricos* (2025)
