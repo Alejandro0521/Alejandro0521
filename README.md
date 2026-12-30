@@ -44,6 +44,8 @@ Combino teoría económica y modelación estadística rigurosa con programación
 
 ### Formación y Certificaciones Concluidas
 
+- **[CS50's Introduction to Databases with SQL](https://cs50.harvard.edu/certificates/7d849cbb-86b9-4dc9-907f-4c9436dbeac7)** — *Harvard University* (`ID: 7d849cbb-86b9-4dc9-907f-4c9436dbeac7`, Dic 2026)
+- **[SQL (Advanced) — Certificación Oficial](https://www.hackerrank.com/certificates/0e80c4a25272)** — *HackerRank* (`ID: 0e80c4a25272`, Dic 2026)
 - **[AI Engineer for Data Scientists Associate — Certificación Oficial](https://www.datacamp.com/certificate/AEDS0011908198581)** — *DataCamp* (`ID: AEDS0011908198581`, Dic 2026)
 - **[Data Analyst Associate — Certificación Oficial](https://www.datacamp.com/certificate/DAA0013123580241)** — *DataCamp* (`ID: DAA0013123580241`, Dic 2026)
 - **[Python Data Associate — Certificación Oficial](https://www.datacamp.com/certificate/PDA0014676284991)** — *DataCamp* (`ID: PDA0014676284991`, Dic 2026)
@@ -57,6 +59,7 @@ Combino teoría económica y modelación estadística rigurosa con programación
 - **IA Aplicada en ENIGH con Python (80 h)** — *Universidad Autónoma Chapingo / Estudios Econométricos* (2025)
 - **IA y Agentforce (20 h) / Introducción a la Ingeniería en IA – Fase I** — *Salesforce* (`2208848010GB`, 2026)
 - **Desarrollo Inteligente con Python e IA (Cursor y Gemini)** — *Santander Open Academy* (2026)
+- **Gestión Efectiva de Proyectos y Equipos** — *Santander Open Academy* (2026)
 
 ---
 
