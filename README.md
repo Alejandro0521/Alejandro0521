@@ -44,6 +44,7 @@ Combino teoría económica y modelación estadística rigurosa con programación
 
 ### Formación y Certificaciones Concluidas
 
+- **[CS50's Introduction to Artificial Intelligence with Python](https://cs50.harvard.edu/certificates/3d63c804-c80c-4f57-8eb5-9186c3444d1d)** — *Harvard University* (`ID: 3d63c804-c80c-4f57-8eb5-9186c3444d1d`, Dic 2026)
 - **[CS50's Introduction to Databases with SQL](https://cs50.harvard.edu/certificates/7d849cbb-86b9-4dc9-907f-4c9436dbeac7)** — *Harvard University* (`ID: 7d849cbb-86b9-4dc9-907f-4c9436dbeac7`, Dic 2026)
 - **[SQL (Advanced) — Certificación Oficial](https://www.hackerrank.com/certificates/0e80c4a25272)** — *HackerRank* (`ID: 0e80c4a25272`, Dic 2026)
 - **[AI Engineer for Data Scientists Associate — Certificación Oficial](https://www.datacamp.com/certificate/AEDS0011908198581)** — *DataCamp* (`ID: AEDS0011908198581`, Dic 2026)
