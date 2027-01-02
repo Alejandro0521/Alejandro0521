@@ -2,7 +2,7 @@
 
 # Gabriel Alejandro Basilio Almaraz
 
-**Estudiante de Ingeniería en Economía Agrícola (UACh – DICEA) · Econometría Aplicada · Ciencia de Datos & IA**
+**Analista de Datos & Economía Agrícola · Python, SQL, Econometría & Finanzas**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-gabriel--basilio--almaraz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-basilio-almaraz/)
 [![Email](https://img.shields.io/badge/Email-al21101693%40chapingo.mx-2E7D32?style=for-the-badge&logo=gmail&logoColor=white)](mailto:al21101693@chapingo.mx)
@@ -42,28 +42,15 @@ Combino teoría económica y modelación estadística rigurosa con programación
 
 ---
 
-### Formación y Certificaciones Concluidas
+### Certificaciones Clave
 
-- **[CS50's Introduction to Artificial Intelligence with Python](https://cs50.harvard.edu/certificates/3d63c804-c80c-4f57-8eb5-9186c3444d1d)** — *Harvard University* (`ID: 3d63c804-c80c-4f57-8eb5-9186c3444d1d`, Dic 2026)
-- **[CS50's Introduction to Databases with SQL](https://cs50.harvard.edu/certificates/7d849cbb-86b9-4dc9-907f-4c9436dbeac7)** — *Harvard University* (`ID: 7d849cbb-86b9-4dc9-907f-4c9436dbeac7`, Dic 2026)
-- **[Build with Retrieval-Augmented Generation (RAG)](https://oaiacademy.credential.net/bfdfca91-22e8-4f0d-ae90-03102eae6051)** — *OpenAI Academy (Accredible)* (`ID: bfdfca91-22e8-4f0d-ae90-03102eae6051`, Ene 2027)
-- **[Intro to Machine Learning](https://www.kaggle.com/learn/certification/alejandrobasi/intro-to-machine-learning)** — *Kaggle* (Ene 2027)
-- **[SQL (Advanced) — Certificación Oficial](https://www.hackerrank.com/certificates/0e80c4a25272)** — *HackerRank* (`ID: 0e80c4a25272`, Dic 2026)
-- **[AI Engineer for Data Scientists Associate — Certificación Oficial](https://www.datacamp.com/certificate/AEDS0011908198581)** — *DataCamp* (`ID: AEDS0011908198581`, Dic 2026)
-- **[Data Analyst Associate — Certificación Oficial](https://www.datacamp.com/certificate/DAA0013123580241)** — *DataCamp* (`ID: DAA0013123580241`, Dic 2026)
-- **[Python Data Associate — Certificación Oficial](https://www.datacamp.com/certificate/PDA0014676284991)** — *DataCamp* (`ID: PDA0014676284991`, Dic 2026)
-- **[Python Developer Associate — Certificación Oficial](https://www.datacamp.com/certificate/PDEVA0014509572620)** — *DataCamp* (`ID: PDEVA0014509572620`, Dic 2026)
-- **[Data Science Math Skills](https://coursera.org/verify/5BORQ5IOO0VQ)** — *Duke University / Coursera* (`ID: 5BORQ5IOO0VQ`, Dic 2026)
-- **[Google Cloud Fundamentals: Core Infrastructure](https://coursera.org/verify/Z6H10HETIV4T)** — *Google Cloud / Coursera* (`ID: Z6H10HETIV4T`, Dic 2026)
-- **[Excel aplicado a los negocios (Nivel Avanzado)](https://coursera.org/verify/KQ57QY9FVE1X)** — *Universidad Austral / Coursera* (`ID: KQ57QY9FVE1X`, Dic 2026)
-- **[Lograr el acceso a los mercados de plantas y productos vegetales](https://elearning.fao.org/admin/tool/certificate/index.php?code=9100639427GB)** — *FAO elearning Academy (ONU)* (`ID: 9100639427GB`, Dic 2026)
-- **[Designing Agribusiness for Sustainable Investment](https://iucnacademy.org/certificate-verification/13F3637E1-13F285535-13950F979/)** — *IUCN Academy* (`ID: 13F3637E1-13F285535-13950F979`, Dic 2026)
-- **[Analista de datos en Python (36 h, Career Track)](https://www.datacamp.com/completed/statement-of-accomplishment/track/ecd0dd83bcdec6b8f9a565a770b185fafb571440)** — *DataCamp* (`Cert. #1,012,519`, Dic 2026)
-- **Excel Financiero (80 h)** — *IDMEX* (`IDMEX2597655968`, 2025–2026)
+- **[CS50's Introduction to Artificial Intelligence with Python](https://cs50.harvard.edu/certificates/3d63c804-c80c-4f57-8eb5-9186c3444d1d)** — *Harvard University* (`ID: 3d63c804-c80c-4f57-8eb5-9186c3444d1d`, 2026)
+- **[CS50's Introduction to Databases with SQL](https://cs50.harvard.edu/certificates/7d849cbb-86b9-4dc9-907f-4c9436dbeac7)** — *Harvard University* (`ID: 7d849cbb-86b9-4dc9-907f-4c9436dbeac7`, 2026)
+- **[SQL (Advanced) — Certificación Oficial](https://www.hackerrank.com/certificates/0e80c4a25272)** — *HackerRank* (`ID: 0e80c4a25272`, 2026)
+- **[Build with Retrieval-Augmented Generation (RAG)](https://oaiacademy.credential.net/bfdfca91-22e8-4f0d-ae90-03102eae6051)** — *OpenAI Academy (Accredible)* (`ID: bfdfca91-22e8-4f0d-ae90-03102eae6051`, 2027)
+- **[Lograr el acceso a los mercados de plantas y productos vegetales](https://elearning.fao.org/admin/tool/certificate/index.php?code=9100639427GB)** — *FAO elearning Academy (ONU)* (`ID: 9100639427GB`, 2026)
+- **[Designing Agribusiness for Sustainable Investment](https://iucnacademy.org/certificate-verification/13F3637E1-13F285535-13950F979/)** — *IUCN Academy* (`ID: 13F3637E1-13F285535-13950F979`, 2026)
 - **IA Aplicada en ENIGH con Python (80 h)** — *Universidad Autónoma Chapingo / Estudios Econométricos* (2025)
-- **IA y Agentforce (20 h) / Introducción a la Ingeniería en IA – Fase I** — *Salesforce* (`2208848010GB`, 2026)
-- **Desarrollo Inteligente con Python e IA (Cursor y Gemini)** — *Santander Open Academy* (2026)
-- **Gestión Efectiva de Proyectos y Equipos** — *Santander Open Academy* (2026)
 
 ---
 
